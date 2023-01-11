@@ -1,24 +1,30 @@
 # Source object
 
 Has a human readable name variable, and a Params object that holds the defaults for the expected params.
+
 It has a .source() function that takes a Params object and the parentclass (the parentclass is expected to be the Window object)
 
 # Action object
 
 Has a human readable name variable, and a Params object that holds the defaults for the expected params.
+
 It has a .action() function that takes a list of Keyframes named "state" and a Keyframe.
+
 The state function is expected to return a new list of Keyframes.
 The object also has a .handle() function that is expected to return a list of QGraphicsItem's.
 
 # Effect object
 
 Is similar to the action object, the differences are:
+
 Instead of a .action() function, it has a .effect() function, which takes a Source object, a Keyframe, and the parentclass which is expected to be the Window object.
+
 It is called during the creation of a OpenGL list.
 
 # Keyframe object
 
 A keyframe object stores an integer which is named "frame", and a Params object which are the params of the keyframe.
+
 The params are expected to be structured in this way:
 
 ```
