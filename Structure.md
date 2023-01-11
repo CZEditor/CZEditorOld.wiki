@@ -1,6 +1,20 @@
 # Source object
 
-Has a human readable name variable, and a default params object.
+Has a human readable name variable, and a Params object that holds the defaults for the expected params.
+It has a .source() function that takes a Params object and the parentclass (the parentclass is expected to be the Window object)
+
+# Action object
+
+Has a human readable name variable, and a Params object that holds the defaults for the expected params.
+It has a .action() function that takes a list of Keyframes named "state" and a Keyframe.
+The state function is expected to return a new list of Keyframes.
+The object also has a .handle() function that is expected to return a list of QGraphicsItem's.
+
+# Effect object
+
+Is similar to the action object, the differences are:
+Instead of a .action() function, it has a .effect() function, which takes a Source object, a Keyframe, and the parentclass which is expected to be the Window object.
+It is called during the creation of a OpenGL list.
 
 # Keyframe object
 
@@ -37,7 +51,7 @@ ASE stands for Actions, Source, Effects. The program starts with a list of keyfr
 ```py
 state = []
 for keyframe in keyframes:
-    state = keyframe.state(state)
+    state = keyframe.action(state)
 ```
 
 The state list is expected to be a list of Keyframe objects.
