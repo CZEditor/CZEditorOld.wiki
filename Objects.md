@@ -60,7 +60,7 @@ A Selectable object is a named tuple with a built-in accessor which stores an in
 * To get all the names, get the .names variable
 
 Examples:
-```
+```py
 dropdown = Selectable(0,(("Alpha",AlphaComposite),("Add",AddComposite),("XOR",XorComposite)))
 dropdown() => AlphaComposite
 dropdown.name() => "Alpha"
