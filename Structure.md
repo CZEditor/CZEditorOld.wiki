@@ -54,7 +54,7 @@ The Keyframe object also has three functions:
 
 * The .source() function which takes a parentclass, expected to be the Window object, returns the result of the function of the source key of the params being called with the params of the source key and the parentclass as the arguments.
 * The .action() function takes a list of Keyframes, iterates over the actions key of the params, and sets the list to the result of the call of the function key of each element with the element's params key, the list of Keyframes, and the current Keyframe itself
-* The .effect function takes a source (expected to be a result of the .source() function) and the parentclass being the Window object. It iterates over the effects key of the keyframe params, calling the function key of each element with the element's params key, the source, and the parentclass.
+* The .effect() function takes a source (expected to be a result of the .source() function) and the parentclass being the Window object. It iterates over the effects key of the keyframe params, calling the function key of each element with the element's params key, the source, and the parentclass.
 
 Code:
 
@@ -72,7 +72,7 @@ def effect(self,source,parentclass):
 
 # ASE pipeline
 
-ASE stands for Actions, Source, Effects. The program starts with a list of keyframes and a blank list which we will call our state. It iterates over all the keyframes, The state list gets set to the result of the keyframe.state() function with the state list itself as the parameter.
+ASE stands for Actions, Source, Effects. The program starts with a list of keyframes and a blank list which we will call our state. It iterates over all the keyframes, The state list gets set to the result of the keyframe.action() function with the state list itself as the parameter.
 
 ```py
 state = []
@@ -82,7 +82,7 @@ for keyframe in keyframes:
 
 The state list is expected to be a list of Keyframe objects.
 
-Next, we iterate over the state, calling the keyframe.composite() function with the parentclass and the keyframe source. In this context, parentclass is the Window object.
+Next, we iterate over the state, calling the keyframe.effect() function with the parentclass and the keyframe source. In this context, parentclass is the Window object.
 
 ```py
 for keyframe in state:
