@@ -8,16 +8,17 @@ It has a .source() function that takes a Params object and the parentclass (the 
 
 Has a human readable name variable, and a Params object that holds the defaults for the expected params.
 
-It has a .action() function that takes a list of Keyframes named "state" and a Keyframe.
+It has a .action() function that takes a Params object, a list of Keyframes named "state" and a Keyframe.
 
-The state function is expected to return a new list of Keyframes.
+The action function is expected to return a new list of Keyframes.
+
 The object also has a .handle() function that is expected to return a list of QGraphicsItem's.
 
 # Effect object
 
 Is similar to the action object, the differences are:
 
-Instead of a .action() function, it has a .effect() function, which takes a Source object, a Keyframe, and the parentclass which is expected to be the Window object.
+Instead of a .action() function, it has a .effect() function, which takes a Source object and the parentclass which is expected to be the Window object.
 
 It is called during the creation of a OpenGL list.
 
@@ -49,6 +50,18 @@ effects:
 Same as actions
 ```
 
+The Keyframe object also has three functions
+```py
+def source(self,parentclass):
+    return self.params.source.function(self.params.source.params,parentclass)
+def action(self,state):
+    for action in self.params.actions:
+        state = action.function(action.params,state,self)
+    return state
+def effect(self,source,parentclass):
+    for effect in self.params.effects:
+        effect.function(effect.params,source,parentclass)
+```
 
 # ASE pipeline
 
@@ -62,9 +75,9 @@ for keyframe in keyframes:
 
 The state list is expected to be a list of Keyframe objects.
 
-Next, we iterate over the state, calling the keyframe.composite() function with the parentclass. In this context, parentclass is the Window object.
+Next, we iterate over the state, calling the keyframe.composite() function with the parentclass and the keyframe source. In this context, parentclass is the Window object.
 
 ```py
 for keyframe in state:
-    keyframe.composite(parentclass)
+    keyframe.effect(keyframe.source(),parentclass)
 ```
