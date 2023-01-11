@@ -54,7 +54,9 @@ The Keyframe object also has three functions:
 
 * The .source() function which takes a parentclass, expected to be the Window object, returns the result of the function of the source key of the params being called with the params of the source key and the parentclass as the arguments.
 * The .action() function takes a list of Keyframes, iterates over the actions key of the params, and sets the list to the result of the call of the function key of each element with the element's params key, the list of Keyframes, and the current Keyframe itself
-* The .effect function takes a source (expected to be a result of the .source() function) and the parentclass being the Window object.
+* The .effect function takes a source (expected to be a result of the .source() function) and the parentclass being the Window object. It iterates over the effects key of the keyframe params, calling the function key of each element with the element's params key, the source, and the parentclass.
+
+Code:
 
 ```py
 def source(self,parentclass):
