@@ -32,8 +32,9 @@ gate.inverted[1]["zero"] => "one"
 # ParamLink
 
 A ParamLink object lets you pass a Params key as a reference. It will directly influence a single Params object key without having to worry what the key name actually is.
-To read from the ParamLink, simply call it as a function.
-To set the value of the ParamLink, call the .set(value) function.
+
+* To read from the ParamLink, simply call it as a function.
+* To set the value of the ParamLink, call the .set(value) function.
 
 #
 
@@ -47,4 +48,26 @@ name.set("Bob")
 name() => "Bob"
 param.name => "Bob"
 
+```
+
+# Selectable
+
+A Selectable object is a named tuple with a built-in accessor which stores an index called the "selector". To create a Selectable object, create it with the initial selected index and a list/tuple structured like this: `(("Name",object),("Name",object)...)`
+
+* To get the selected value, call the object like a function.
+* To change the selector index, set the .index property to the value you want. 
+* To get the name of the selected value, call .name()
+* To get all the names, get the .names variable
+
+Examples:
+```
+dropdown = Selectable(0,(("Alpha",AlphaComposite),("Add",AddComposite),("XOR",XorComposite)))
+dropdown() => AlphaComposite
+dropdown.name() => "Alpha"
+dropdown.names => ("Alpha","Add","XOR")
+dropdown.index = 1
+dropdown() => AddComposite
+dropdown.index = 2
+dropdown() => XorComposite
+dropdown()(SomeImage1,SomeImage2) => Image
 ```
