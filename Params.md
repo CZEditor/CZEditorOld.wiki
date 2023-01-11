@@ -1,5 +1,4 @@
-# Params
-Params is a container holding keyed variables. It can be accessed like a class or a dictionary. Each dictionary inside the Params object gets turned into a Params object.
+The Params object is a container holding keyed variables. It can be accessed like a class or a dictionary. Each dictionary inside the Params object gets turned into a Params object.
 
 #
 
