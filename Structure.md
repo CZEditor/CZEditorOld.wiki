@@ -1,3 +1,7 @@
+# Source object
+
+Has a human readable name variable, and a default params object.
+
 # Keyframe object
 
 A keyframe object stores an integer which is named "frame", and a Params object which are the params of the keyframe.
