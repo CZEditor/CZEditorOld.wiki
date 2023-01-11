@@ -1,3 +1,5 @@
+# Params
+
 The Params object is a container holding keyed variables. It can be accessed like a class or a dictionary. Each dictionary inside the Params object gets turned into a Params object.
 
 #
@@ -26,3 +28,7 @@ gate.inverted[0].one => "one"
 gate.inverted[1].one => "zero"
 gate.inverted[1]["zero"] => "one"
 ```
+
+# ParamLink
+
+A ParamLink object lets you pass a Params key as a reference.
