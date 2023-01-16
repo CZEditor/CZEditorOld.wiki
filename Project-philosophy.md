@@ -12,4 +12,9 @@
 - No magic. Everything should happen logically and predictably.
 - What you see is what you get. Make the UI readable and clearly convey every information.
 6. A panel that expands horizontally, should have elements laid out vertically, and vice-versa
-- 
+- Never make a wide keyframe option property. The panel scrolls up and down for a reason!
+7. Use as little pop-ups and panels as possible.
+- Always try to use an existing panel (the timeline is good, viewport gizmos are even better). Example: Show animation keyframes on a timeline overlay.
+8. Dont check, ask.
+- Never check what a thing is to do something, make that object do the thing for yoy because it knows what it is.
+9. Trust your code.
