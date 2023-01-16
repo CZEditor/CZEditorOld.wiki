@@ -22,4 +22,4 @@
 - If there is an unsupported parameter which you expect, check for it.
 10. Dont be afraid to have fun
 - This editor isnt meant to be professional, its also not meant to be a toy. It is a tool which has fun with the concept of video editing. While also being very reliable and efficient.
-- Meme generators, crappy 2007 quality export, windows movie maker effects, sound library with meme sounds (up to date), etc. are welcome.
+- Meme generators(like imgflip), crappy 2007 quality export, windows movie maker effects/transitions, sound library with meme sounds (up to date), etc. are welcome.
