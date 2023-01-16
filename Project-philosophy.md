@@ -19,3 +19,4 @@
 - Never check what a thing is to do something, make that object do the thing for yoy because it knows what it is.
 9. Trust your code.
 - You know what parameters a function will get, always expect them.
+- If there is an unsupported parameter which you expect, check for it.
