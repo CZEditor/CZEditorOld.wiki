@@ -68,3 +68,8 @@
 - Most actions should be done through the viewport or timeline.
 
 ***
+
+13. **If the user doesn't care about something, don't make him do it.**
+- Always have a short way to achieve a satisfying result. Presets are the best example. If the user does not care about ffmpeg export settings, have presets that the user can trust that they will render with an acceptable file size, speed and quality.
+
+***
