@@ -58,5 +58,13 @@
 
 11. **Keyframes are here for a reason**
 - A keyframe technically does not have a duration, it can exist indefenitely. This allows for simple backgrounds or overlays to exist until the end of the video.
+- A keyframe does not have a type. No "special" keyframes allowed. This allows for great flexibility and predictable behavior.
+- A keyframe can have its own gizmos on the timeline. For example: a effect duration slider, keyframe connection, volume adjustment, and so on.
+- A keyframe should display some info on its icon. Whether it be a sound icon, current video frame, image, effect icon, it needs to have atleast some information to distinguish keyframes.
+
+***
+
+12. **Avoid forcing the user to use the keyframe options panel**
+- Most actions should be done through the viewport or timeline.
 
 ***
