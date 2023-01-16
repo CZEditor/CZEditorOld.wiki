@@ -41,7 +41,7 @@
 
 8. **Dont check, ask.**
 - Never check what a thing is to do something, make that object do the thing for you because it knows what it is.
-
+- Avoid if else
 ***
 
 9. **Trust your code.**
@@ -53,5 +53,10 @@
 10. **Dont be afraid to have fun**
 - This editor isnt meant to be professional, its also not meant to be a toy. It is a tool which has fun with the concept of video editing. While also being very reliable and efficient.
 - Meme generators (like imgflip), crappy 2007 quality export, windows movie maker effects/transitions, sound library with meme sounds (relevant and up to date), etc. are welcome.
+
+***
+
+11. **Keyframes are here for a reason**
+- A keyframe technically does not have a duration, it can exist indefenitely. This allows for simple backgrounds or overlays to exist until the end of the video.
 
 ***
