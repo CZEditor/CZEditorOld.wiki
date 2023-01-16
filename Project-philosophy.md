@@ -1,25 +1,57 @@
+
+***
+
 1. **The viewport is the most important**
 - The viewport should be the biggest UI element.
 - Instead of shrinking the viewport, try shrinking some other panel
+
+***
+
 2. **Think about the user and what he needs.**
 - The user is either a complete beginner who wants to make a quick meme, or a power user who wants to make a property equal the result of a math equation of two other properties and the current frame number. Do not disappoint/overwhelm the user in both of these cases
+
+***
+
 3. **Make things easily accessible and accessibly easy**
 - Make features be accessible so that anybody knows where to go to get them.
 - Make features be easy by making tips, built-in presets, tutorials, and problem detectors which inform the user on what to do when there is an issue.
+
+***
+
 4. **Work with what you provide to the user**
 - If there is no way to make what you want with the things the user can do, make that way by giving the user a new tool/feature.
+
+***
+
 5. **Everything should be clear**
 - No magic. Everything should happen logically and predictably.
 - What you see is what you get. Make the UI readable and clearly convey every information.
+
+***
+
 6. **A panel that expands horizontally, should have elements laid out vertically, and vice-versa**
 - Never make a wide keyframe option property. The panel scrolls up and down for a reason!
+
+***
+
 7. **Use as little pop-ups and panels as possible.**
 - Always try to use an existing panel (the timeline is good, viewport gizmos are even better). Example: Show animation keyframes on a timeline overlay.
+
+***
+
 8. **Dont check, ask.**
-- Never check what a thing is to do something, make that object do the thing for yoy because it knows what it is.
+- Never check what a thing is to do something, make that object do the thing for you because it knows what it is.
+
+***
+
 9. **Trust your code.**
 - You know what parameters a function will get, always expect them.
 - If there is an unsupported parameter which you expect, check for it.
+
+***
+
 10. **Dont be afraid to have fun**
 - This editor isnt meant to be professional, its also not meant to be a toy. It is a tool which has fun with the concept of video editing. While also being very reliable and efficient.
 - Meme generators(like imgflip), crappy 2007 quality export, windows movie maker effects/transitions, sound library with meme sounds (up to date), etc. are welcome.
+
+***
