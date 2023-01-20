@@ -56,3 +56,9 @@ Functions for each type of object, note that each one is optional and doesn't ne
 Returns a numpy array with shape (image_height,image_width,4)
 
 - `sound(params:Params,keyframe:Keyframe,sample:int)` Two first arguments are the same, and sample is the start sound sample. Returns a numpy array with shape (1024,2) and samples are in project sample rate.
+
+- `timelineItem(params:Params,keyframe:Keyframe,windowObject)` Returns a list of timeline gizmos, initalized with the same arguments.
+
+- `seek(params:Params,frame:int)` Returns nothing, called in a thread. Intended for pre-seeking streams and other slow-to-seek objects.
+
+- `viewportItem(params:Params)` Returns a list of viewport gizmos, initialized with the params.
