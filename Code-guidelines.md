@@ -1,8 +1,8 @@
 # Variable names
 
-- `windowObject` *Variable, Parameter* : Always the one and only Window object.
-- `frame` *Parameter* : The time expressed in project frames since the keyframe start.
-- `params` *Parameter* : Expected Params object.
+- `windowObject` : **Variable, Argument** : Always the one and only Window object.
+- `frame` : **Argument** : The time expressed in project frames since the keyframe start.
+- `params` : **Argument** : Expected Params object.
 
 
 
@@ -52,4 +52,7 @@ Functions for each type of object, note that each one is optional and doesn't ne
 
 ## Source
 
-- `image(params:Params,keyframe:Keyframe,frame:int)` Takes the expected params, the keyframe which contains the object, and frame.
+- `image(params:Params,keyframe:Keyframe,frame:int)` Takes the expected params, the keyframe which contains the object, and frame. 
+Returns a numpy array with shape (image_height,image_width,4)
+
+- `sound(params:Params,keyframe:Keyframe,sample:int)` Two first arguments are the same, and sample is the start sound sample. Returns a numpy array with shape (1024,2) and samples are in project sample rate.
