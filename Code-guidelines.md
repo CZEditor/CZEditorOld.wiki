@@ -1,13 +1,19 @@
+# Variable names
+
+- `windowObject` *Variable, Parameter* : Always the one and only Window object.
+- `frame` *Parameter* : The time expressed in project frames since the keyframe start.
+- `params` *Parameter* : Expected Params object.
+
+
 
 ***
 
-1. When you need to access the Window object, add a parameter to the function that needs it with the name windowClass.
+1. If a function needs to access the Window object, pass in the windowObject parameter
 
 ```py
-def somefunction(windowClass):
-    windowClass.timeline.scene.addItem(...)
+def somefunction(windowObject):
+    windowObject.timeline.scene.addItem(...)
 ```
-And make sure to ALWAYS pass in the one and only Window object.
 
 ***
 
@@ -26,3 +32,24 @@ def source(params:Params):
 ```
 
 ***
+
+3. Conform to a standard. The program expects a function to behave a certain way and that expectation should not be disregarded.
+
+All ASE objects must have:
+- A name variable.
+- A default params object which the functions inside the object will expect.
+
+```py
+class SomeSource:
+    name = "Some Source"
+    params = Params({
+        "path":StringProperty(""),
+        "speed":IntProperty(1)
+    })
+```
+
+Functions for each type of object, note that each one is optional and doesn't need to exist
+
+## Source
+
+- `image(params:Params,keyframe:Keyframe,frame:int)` Takes the expected params, the keyframe which contains the object, and frame.
