@@ -57,8 +57,18 @@ Returns a numpy array with shape (image_height,image_width,4)
 
 - `sound(params:Params,keyframe:Keyframe,sample:int)` Two first arguments are the same, and sample is the start sound sample. Returns a numpy array with shape (1024,2) and samples are in project sample rate.
 
-- `timelineItem(params:Params,keyframe:Keyframe,windowObject)` Returns a list of timeline gizmos, initalized with the same arguments.
+- `timelineGizmos(params:Params,keyframe:Keyframe,windowObject)` Returns a list of timeline gizmos, initalized with the same arguments.
 
-- `seek(params:Params,frame:int)` Returns nothing, called in a thread. Intended for pre-seeking streams and other slow-to-seek objects.
+- `seek(params:Params,frame:int)` Returns nothing, gets called in a thread. Intended for pre-seeking streams and other slow-to-seek objects.
 
-- `viewportItem(params:Params)` Returns a list of viewport gizmos, initialized with the params.
+- `viewportGizmos(params:Params,windowObject)` Returns a list of viewport gizmos, initialized with the same arguments.
+
+## Action
+
+- Has the same functions as Source but without `image` and `sound`. Instead, it has `action(params:Params,stateToModify:list,keyframe:Keyframe,frame:int)` where stateToModify is a list of Keyframe objects. Returns a new Keyframe object list.
+
+## Effect
+
+- Same case as the Actions object. Has a `imageEffect` and `soundEffect` function. 
+- `imageEffect(params:Params,image,vertices,keyframe:Keyframe,frame:int)` image is an ndarray returned by the Source.image function and vertices is a numpy array. Returns a tuple of new image and vertices. Also gets called inside an OpenGL context.
+- `soundEffect(params:Params,sound,sample:int)` sound is an numpy array returned by the Source.sound function. Sample is the same as in Source.sound. Returns a new numpy array of size of the original.
